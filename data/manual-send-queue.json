@@ -1,0 +1,52 @@
+[
+  {
+    "id": "lead_4823d51d3dc2",
+    "source": "demo",
+    "city": "Shinjuku",
+    "businessName": "Lash Atelier M",
+    "niche": "eyelash",
+    "nicheLabelRu": "Салон наращивания ресниц",
+    "nicheLabelJa": "まつげサロン",
+    "websiteUrl": "https://example.org",
+    "instagramUrl": "https://instagram.com/lashatelierm",
+    "instagramHandle": "lashatelierm",
+    "lineUrl": "https://lin.ee/example",
+    "contactPage": "https://example.org/contact",
+    "emails": [
+      "info@example.org"
+    ],
+    "isChain": false,
+    "salesStage": "captured",
+    "score": 100,
+    "bestChannel": "instagram",
+    "qualifies": true,
+    "draftMessage": "Lash Atelier M様のInstagramを拝見し、雰囲気づくりがとても丁寧で素敵だと感じました。ご予約導線を今の世界観のままもう少し分かりやすく整えるお手伝いができるかもしれないと思い、ご参考までにご連絡しました。",
+    "backupMessage": "Lash Atelier M様、突然のご連絡失礼いたします。今の雰囲気を崩さずに、ご予約導線を少し分かりやすくできる余地があるかもしれないと思い、ご参考までにご連絡しました。",
+    "operatorStatus": "ready_for_manual_send"
+  },
+  {
+    "id": "lead_8ee7d012e902",
+    "source": "demo",
+    "city": "Shibuya",
+    "businessName": "Nail Salon Sakura",
+    "niche": "nail",
+    "nicheLabelRu": "Маникюрный салон",
+    "nicheLabelJa": "ネイルサロン",
+    "websiteUrl": "https://example.com",
+    "instagramUrl": "https://instagram.com/nailsakura",
+    "instagramHandle": "nailsakura",
+    "lineUrl": "",
+    "contactPage": "https://example.com/contact",
+    "emails": [
+      "hello@example.com"
+    ],
+    "isChain": false,
+    "salesStage": "captured",
+    "score": 90,
+    "bestChannel": "instagram",
+    "qualifies": true,
+    "draftMessage": "Nail Salon Sakura様のInstagramを拝見し、雰囲気づくりがとても丁寧で素敵だと感じました。ご予約導線を今の世界観のままもう少し分かりやすく整えるお手伝いができるかもしれないと思い、ご参考までにご連絡しました。",
+    "backupMessage": "Nail Salon Sakura様、突然のご連絡失礼いたします。今の雰囲気を崩さずに、ご予約導線を少し分かりやすくできる余地があるかもしれないと思い、ご参考までにご連絡しました。",
+    "operatorStatus": "ready_for_manual_send"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "lead_8ee7d012e902",
+    "source": "demo",
+    "city": "Shibuya",
+    "businessName": "Nail Salon Sakura",
+    "niche": "nail",
+    "nicheLabelRu": "Маникюрный салон",
+    "nicheLabelJa": "ネイルサロン",
+    "websiteUrl": "https://example.com",
+    "instagramUrl": "https://instagram.com/nailsakura",
+    "instagramHandle": "nailsakura",
+    "lineUrl": "",
+    "contactPage": "https://example.com/contact",
+    "emails": [
+      "hello@example.com"
+    ],
+    "isChain": false,
+    "salesStage": "captured",
+    "createdAt": "2026-04-10T13:12:52.792Z",
+    "updatedAt": "2026-04-10T13:12:52.793Z"
+  },
+  {
+    "id": "lead_4823d51d3dc2",
+    "source": "demo",
+    "city": "Shinjuku",
+    "businessName": "Lash Atelier M",
+    "niche": "eyelash",
+    "nicheLabelRu": "Салон наращивания ресниц",
+    "nicheLabelJa": "まつげサロン",
+    "websiteUrl": "https://example.org",
+    "instagramUrl": "https://instagram.com/lashatelierm",
+    "instagramHandle": "lashatelierm",
+    "lineUrl": "https://lin.ee/example",
+    "contactPage": "https://example.org/contact",
+    "emails": [
+      "info@example.org"
+    ],
+    "isChain": false,
+    "salesStage": "captured",
+    "createdAt": "2026-04-10T13:12:52.794Z",
+    "updatedAt": "2026-04-10T13:12:52.794Z"
+  }
+]

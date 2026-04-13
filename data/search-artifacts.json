@@ -1,0 +1,429 @@
+{
+  "yahooQueries": [
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "nail",
+      "query": "Tokyo ネイルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "nail",
+      "query": "Tokyo ネイル Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%83%8D%E3%82%A4%E3%83%AB%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "eyelash",
+      "query": "Tokyo まつげサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%81%BE%E3%81%A4%E3%81%92%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "eyelash",
+      "query": "Tokyo アイラッシュサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "eyelash",
+      "query": "Tokyo まつエク Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%81%BE%E3%81%A4%E3%82%A8%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "esthetic",
+      "query": "Tokyo エステサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%82%A8%E3%82%B9%E3%83%86%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "esthetic",
+      "query": "Tokyo フェイシャルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "beauty_clinic",
+      "query": "Tokyo 美容クリニック Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E7%BE%8E%E5%AE%B9%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "beauty_clinic",
+      "query": "Tokyo 美容皮膚科 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E7%BE%8E%E5%AE%B9%E7%9A%AE%E8%86%9A%E7%A7%91%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "hair",
+      "query": "Tokyo 美容室 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E7%BE%8E%E5%AE%B9%E5%AE%A4%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Tokyo",
+      "niche": "hair",
+      "query": "Tokyo ヘアサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Tokyo%20%E3%83%98%E3%82%A2%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "nail",
+      "query": "Shibuya ネイルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "nail",
+      "query": "Shibuya ネイル Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%83%8D%E3%82%A4%E3%83%AB%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "eyelash",
+      "query": "Shibuya まつげサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%81%BE%E3%81%A4%E3%81%92%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "eyelash",
+      "query": "Shibuya アイラッシュサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "eyelash",
+      "query": "Shibuya まつエク Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%81%BE%E3%81%A4%E3%82%A8%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "esthetic",
+      "query": "Shibuya エステサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%82%A8%E3%82%B9%E3%83%86%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "esthetic",
+      "query": "Shibuya フェイシャルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "beauty_clinic",
+      "query": "Shibuya 美容クリニック Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E7%BE%8E%E5%AE%B9%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "beauty_clinic",
+      "query": "Shibuya 美容皮膚科 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E7%BE%8E%E5%AE%B9%E7%9A%AE%E8%86%9A%E7%A7%91%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "hair",
+      "query": "Shibuya 美容室 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E7%BE%8E%E5%AE%B9%E5%AE%A4%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shibuya",
+      "niche": "hair",
+      "query": "Shibuya ヘアサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shibuya%20%E3%83%98%E3%82%A2%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "nail",
+      "query": "Shinjuku ネイルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "nail",
+      "query": "Shinjuku ネイル Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%83%8D%E3%82%A4%E3%83%AB%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "eyelash",
+      "query": "Shinjuku まつげサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%81%BE%E3%81%A4%E3%81%92%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "eyelash",
+      "query": "Shinjuku アイラッシュサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "eyelash",
+      "query": "Shinjuku まつエク Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%81%BE%E3%81%A4%E3%82%A8%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "esthetic",
+      "query": "Shinjuku エステサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%82%A8%E3%82%B9%E3%83%86%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "esthetic",
+      "query": "Shinjuku フェイシャルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "beauty_clinic",
+      "query": "Shinjuku 美容クリニック Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E7%BE%8E%E5%AE%B9%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "beauty_clinic",
+      "query": "Shinjuku 美容皮膚科 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E7%BE%8E%E5%AE%B9%E7%9A%AE%E8%86%9A%E7%A7%91%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "hair",
+      "query": "Shinjuku 美容室 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E7%BE%8E%E5%AE%B9%E5%AE%A4%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Shinjuku",
+      "niche": "hair",
+      "query": "Shinjuku ヘアサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Shinjuku%20%E3%83%98%E3%82%A2%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "nail",
+      "query": "Ikebukuro ネイルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "nail",
+      "query": "Ikebukuro ネイル Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%83%8D%E3%82%A4%E3%83%AB%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "eyelash",
+      "query": "Ikebukuro まつげサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%81%BE%E3%81%A4%E3%81%92%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "eyelash",
+      "query": "Ikebukuro アイラッシュサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "eyelash",
+      "query": "Ikebukuro まつエク Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%81%BE%E3%81%A4%E3%82%A8%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "esthetic",
+      "query": "Ikebukuro エステサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%82%A8%E3%82%B9%E3%83%86%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "esthetic",
+      "query": "Ikebukuro フェイシャルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "beauty_clinic",
+      "query": "Ikebukuro 美容クリニック Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E7%BE%8E%E5%AE%B9%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "beauty_clinic",
+      "query": "Ikebukuro 美容皮膚科 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E7%BE%8E%E5%AE%B9%E7%9A%AE%E8%86%9A%E7%A7%91%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "hair",
+      "query": "Ikebukuro 美容室 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E7%BE%8E%E5%AE%B9%E5%AE%A4%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Ikebukuro",
+      "niche": "hair",
+      "query": "Ikebukuro ヘアサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Ikebukuro%20%E3%83%98%E3%82%A2%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "nail",
+      "query": "Yokohama ネイルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "nail",
+      "query": "Yokohama ネイル Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%83%8D%E3%82%A4%E3%83%AB%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "eyelash",
+      "query": "Yokohama まつげサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%81%BE%E3%81%A4%E3%81%92%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "eyelash",
+      "query": "Yokohama アイラッシュサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "eyelash",
+      "query": "Yokohama まつエク Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%81%BE%E3%81%A4%E3%82%A8%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "esthetic",
+      "query": "Yokohama エステサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%82%A8%E3%82%B9%E3%83%86%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "esthetic",
+      "query": "Yokohama フェイシャルサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "beauty_clinic",
+      "query": "Yokohama 美容クリニック Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E7%BE%8E%E5%AE%B9%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "beauty_clinic",
+      "query": "Yokohama 美容皮膚科 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E7%BE%8E%E5%AE%B9%E7%9A%AE%E8%86%9A%E7%A7%91%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "hair",
+      "query": "Yokohama 美容室 Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E7%BE%8E%E5%AE%B9%E5%AE%A4%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    },
+    {
+      "source": "yahoo_japan",
+      "area": "Yokohama",
+      "niche": "hair",
+      "query": "Yokohama ヘアサロン Instagram LINE 予約",
+      "url": "https://search.yahoo.co.jp/search?p=Yokohama%20%E3%83%98%E3%82%A2%E3%82%B5%E3%83%AD%E3%83%B3%20Instagram%20LINE%20%E4%BA%88%E7%B4%84"
+    }
+  ],
+  "captures": [
+    {
+      "id": "lead_8ee7d012e902",
+      "source": "demo",
+      "city": "Shibuya",
+      "businessName": "Nail Salon Sakura",
+      "niche": "nail",
+      "nicheLabelRu": "Маникюрный салон",
+      "nicheLabelJa": "ネイルサロン",
+      "websiteUrl": "https://example.com",
+      "instagramUrl": "https://instagram.com/nailsakura",
+      "instagramHandle": "nailsakura",
+      "lineUrl": "",
+      "contactPage": "https://example.com/contact",
+      "emails": [
+        "hello@example.com"
+      ],
+      "isChain": false,
+      "salesStage": "captured"
+    },
+    {
+      "id": "lead_4823d51d3dc2",
+      "source": "demo",
+      "city": "Shinjuku",
+      "businessName": "Lash Atelier M",
+      "niche": "eyelash",
+      "nicheLabelRu": "Салон наращивания ресниц",
+      "nicheLabelJa": "まつげサロン",
+      "websiteUrl": "https://example.org",
+      "instagramUrl": "https://instagram.com/lashatelierm",
+      "instagramHandle": "lashatelierm",
+      "lineUrl": "https://lin.ee/example",
+      "contactPage": "https://example.org/contact",
+      "emails": [
+        "info@example.org"
+      ],
+      "isChain": false,
+      "salesStage": "captured"
+    }
+  ]
+}
